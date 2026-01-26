@@ -1,0 +1,29 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Node modules (si decides usar npm en el futuro)
+node_modules/
+
+# Archivos de build (si decides usar un bundler)
+dist/
+build/
+
+# Variables de entorno
+.env
+.env.local
+
+# Carpeta de backups personales
+backups/
+old/

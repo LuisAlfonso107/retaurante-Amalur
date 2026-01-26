@@ -1,11 +1,780 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Smash Burger Amalur - Barakaldo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="images/SmaAmalur.png" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
 </head>
 <body>
-    <H1>Restaurant Amalur</H1>
-</body>
+    <!-- Header / Navegación -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Logo -->
+                <a href="#hero" class="logo">
+                    <div class="logo-icon">
+                        <img src="images/logo.JPG" alt="Smash Burger Amalur Logo" class="logo-image">
+                    </div>
+                    <div class="logo-text">
+                        <h1 class="logo-title">Smash Burger <span class="logo-highlight">Amalur</span></h1>
+                        <p class="logo-subtitle">Amalur Taberna</p>
+                    </div>
+                </a>
+
+                <!-- Menú Desktop -->
+                <ul class="nav-menu">
+                    <li><a href="#hero" class="nav-link">Inicio</a></li>
+                    <li><a href="#menu" class="nav-link">Hamburguesas</a></li>
+                    <li><a href="#entrantes" class="nav-link">Entrantes</a></li>
+                    <li><a href="#domingos" class="nav-link">Domingos</a></li>
+                    <li><a href="#ubicacion" class="nav-link">Ubicación</a></li>
+                    <li class="nav-contact">
+                        <a href="https://wa.me/34944049866?text=nos%20gustaría%20reservar" class="nav-phone" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="#reserva" class="btn btn-reserva">Reservar</a>
+                    </li>
+                </ul>
+
+                <!-- Menú Hamburguesa Mobile - USANDO CHECKBOX -->
+                <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+                <label for="menu-toggle" class="menu-toggle">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </label>
+
+                <!-- Menú Mobile -->
+                <div class="mobile-menu">
+                    <div class="mobile-menu-content">
+                        <div class="mobile-menu-header">
+                            <div class="mobile-logo">
+                                <img src="images/logo.JPG" alt="Smash Burger Amalur Logo" class="mobile-logo-image">
+                                <div class="mobile-logo-text">
+                                    <h2 class="mobile-logo-title">Smash Burger <span class="mobile-logo-highlight">Amalur</span></h2>
+                                    <p class="mobile-logo-subtitle">Amalur Taberna</p>
+                                </div>
+                            </div>
+                            <label for="menu-toggle" class="mobile-menu-close">
+                                <i class="fas fa-times"></i>
+                            </label>
+                        </div>
+                        <nav class="mobile-nav">
+                            <a href="#hero" class="mobile-nav-link">Inicio</a>
+                            <a href="#menu" class="mobile-nav-link">Hamburguesas</a>
+                            <a href="#entrantes" class="mobile-nav-link">Entrantes</a>
+                            <a href="#domingos" class="mobile-nav-link">Domingos</a>
+                            <a href="#ubicacion" class="mobile-nav-link">Ubicación</a>
+                        </nav>
+                        <div class="mobile-contact">
+                            <a href="https://wa.me/34944049866?text=nos%20gustaría%20reservar" class="mobile-phone" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-whatsapp"></i>
+                                WhatsApp
+                            </a>
+                            <a href="#reserva" class="btn btn-reserva-mobile">Reservar Mesa</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="hero" class="hero">
+        <!-- Patrón de fondo -->
+        <div class="hero-pattern"></div>
+
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Contenido de texto -->
+                <div class="hero-content">
+
+                    <h1 class="hero-title">
+                        Las Smash Burgers
+                        <span class="title-gradient">más brutales</span>
+                        de Barakaldo
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Sabor artesanal, ingredientes premium y el toque especial de la casa. 
+                        Cada bocado es una experiencia única.
+                    </p>
+
+
+                    <!-- Info rápida -->
+                    <div class="hero-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Barakaldo</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <span>12:00 - 23:00</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <span>944 049 866</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen Hero -->
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <div class="image-glow"></div>
+                        <img src="images/logo.JPG" 
+                             alt="Smash Burger Premium" 
+                             class="hero-burger-image">
+                        
+                        <!-- Badge flotante 1 -->
+                        <div class="floating-badge badge-1">
+                            <div class="badge-icon">🔥</div>
+                            <div class="badge-text">
+                                <p class="badge-label">Smash Technique</p>
+                                <p class="badge-value">200°C Plancha</p>
+                            </div>
+                        </div>
+
+                        <!-- Badge flotante 2 -->
+                        <div class="floating-badge badge-2">
+                            <p class="badge-percent">100%</p>
+                            <p class="badge-label">Artesanal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll indicator con CSS puro -->
+            <div class="scroll-indicator">
+                <a href="#menu" class="scroll-down">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Storytelling -->
+    <section class="storytelling">
+        <div class="story-decor decor-1"></div>
+        <div class="story-decor decor-2"></div>
+
+        <div class="container">
+            <div class="story-content">
+                <span class="section-tag">Nuestra Historia</span>
+                <h2 class="section-title">
+                    El arte del
+                    <span class="text-gradient">Smash</span>
+                </h2>
+                <p class="story-text">
+                    Nuestras hamburguesas nacen del amor por el sabor auténtico: 
+                    <strong>carne smash</strong> aplastada en plancha ardiente, 
+                    <strong>pan brioche artesanal</strong> horneado cada mañana 
+                    y <strong>recetas únicas</strong> que despiertan los sentidos.
+                </p>
+                <p class="story-subtext">
+                    Cada ingrediente es seleccionado con mimo: ternera de caserío vasco, 
+                    quesos de fundición perfecta y salsas elaboradas en nuestra cocina.
+                </p>
+
+                <!-- Estadísticas -->
+                <div class="story-stats">
+                    <div class="stat-item">
+                        <p class="stat-number">7</p>
+                        <p class="stat-label">Burgers únicas</p>
+                    </div>
+                    <div class="stat-item">
+                        <p class="stat-number">100%</p>
+                        <p class="stat-label">Ingredientes frescos</p>
+                    </div>
+                    <div class="stat-item">
+                        <p class="stat-number">∞</p>
+                        <p class="stat-label">Pasión</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Hamburguesas -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestro Menú</span>
+                <h2 class="section-title">
+                    Hamburguesas
+                    <span class="text-gradient">Destacadas</span>
+                </h2>
+                <p class="section-subtitle">
+                    Cada una de nuestras creaciones es una obra maestra del sabor
+                </p>
+            </div>
+
+            <div class="burgers-grid">
+                <!-- Amalur Burger -->
+                <div class="burger-card">
+                    <div class="burger-image">
+                        <img src="images/SmaAmalur.png" alt="Amalur Burger">
+                        <div class="burger-overlay">
+                            <span>¡Pruébala!</span>
+                        </div>
+                        <div class="burger-badges">
+                            <span class="badge badge-signature">
+                                <i class="fas fa-star"></i>
+                                Signature
+                            </span>
+                        </div>
+                    </div>
+                    <div class="burger-content">
+                        <h3 class="burger-name">Amalur Burger</h3>
+                        <p class="burger-description">
+                            Doble smash de ternera, cheddar fundido, bacon crujiente, cebolla caramelizada y salsa secreta de la casa
+                        </p>
+                    </div>
+                    <div class="burger-accent"></div>
+                </div>
+
+                <!-- La Coqueta Trufada -->
+                <div class="burger-card">
+                    <div class="burger-image">
+                        <img src="images/trufa.png" alt="La Coqueta Trufada">
+                        <div class="burger-overlay">
+                            <span>¡Pruébala!</span>
+                        </div>
+                        <div class="burger-badges">
+                            <span class="badge badge-premium">
+                                <i class="fas fa-sparkles"></i>
+                                Premium
+                            </span>
+                        </div>
+                    </div>
+                    <div class="burger-content">
+                        <h3 class="burger-name">La Coqueta Trufada</h3>
+                        <p class="burger-description">
+                            Smash burger con crema de trufa negra, rúcula fresca, queso brie fundido y reducción de Pedro Ximénez
+                        </p>
+                    </div>
+                    <div class="burger-accent"></div>
+                </div>
+
+                <!-- Smash Clásica -->
+                <div class="burger-card">
+                    <div class="burger-image">
+                        <img src="images/smash.png" alt="Smash">
+                        <div class="burger-overlay">
+                            <span>¡Pruébala!</span>
+                        </div>
+                    </div>
+                    <div class="burger-content">
+                        <h3 class="burger-name">Smash</h3>
+                        <p class="burger-description">
+                            El sabor auténtico: smash de ternera, queso americano, pepinillos, cebolla, lechuga y salsa burger
+                        </p>
+                    </div>
+                    <div class="burger-accent"></div>
+                </div>
+
+                <!-- Smash Emmy Burger -->
+                <div class="burger-card">
+                    <div class="burger-image">
+                        <img src="images/emmy.png" alt="Smash Emmy Burger">
+                        <div class="burger-overlay">
+                            <span>¡Pruébala!</span>
+                        </div>
+                        <div class="burger-badges">
+                            <span class="badge badge-popular">
+                                <i class="fas fa-fire"></i>
+                                Popular
+                            </span>
+                        </div>
+                    </div>
+                    <div class="burger-content">
+                        <h3 class="burger-name">Smash Emmy Burger</h3>
+                        <p class="burger-description">
+                            Inspirada en la legendaria: doble smash con cebolla integrada, queso americano y salsa especial
+                        </p>
+                    </div>
+                    <div class="burger-accent"></div>
+                </div>
+
+                <!-- Veggie Smash -->
+                <div class="burger-card">
+                    <div class="burger-image">
+                        <img src="images/vegana.png" alt="Veggie Smash">
+                        <div class="burger-overlay">
+                            <span>¡Pruébala!</span>
+                        </div>
+                        <div class="burger-badges">
+                            <span class="badge badge-veggie">
+                                <i class="fas fa-leaf"></i>
+                                Veggie
+                            </span>
+                        </div>
+                    </div>
+                    <div class="burger-content">
+                        <h3 class="burger-name">Veggie Smash</h3>
+                        <p class="burger-description">
+                            Medallón de garbanzos y quinoa, queso gouda ahumado, aguacate fresco y mayonesa de chipotle
+                        </p>
+                    </div>
+                    <div class="burger-accent"></div>
+                </div>
+
+                <!-- Vegana Dulce Rebelión -->
+                <div class="burger-card">
+                    <div class="burger-image">
+                        <img src="images/DulseRebelio.png" alt="Vegana Dulce Rebelión">
+                        <div class="burger-overlay">
+                            <span>¡Pruébala!</span>
+                        </div>
+                        <div class="burger-badges">
+                            <span class="badge badge-vegan">
+                                <i class="fas fa-leaf"></i>
+                                Vegana
+                            </span>
+                        </div>
+                    </div>
+                    <div class="burger-content">
+                        <h3 class="burger-name">Vegana Dulce Rebelión</h3>
+                        <p class="burger-description">
+                            Beyond meat, queso vegano fundido, cebolla caramelizada al bourbon y salsa BBQ casera
+                        </p>
+                    </div>
+                    <div class="burger-accent"></div>
+                </div>
+
+                <!-- La Vizcaína Suprema -->
+                <div class="burger-card">
+                    <div class="burger-image">
+                        <img src="images/vizcaina.png" alt="La Vizcaína Suprema">
+                        <div class="burger-overlay">
+                            <span>¡Pruébala!</span>
+                        </div>
+                        <div class="burger-badges">
+                            <span class="badge badge-signature">
+                                <i class="fas fa-star"></i>
+                                Signature
+                            </span>
+                        </div>
+                    </div>
+                    <div class="burger-content">
+                        <h3 class="burger-name">La Vizcaína Suprema</h3>
+                        <p class="burger-description">
+                            Triple smash, txistorra de Arbizu, pimientos del piquillo, queso Idiazábal y alioli de ajo negro
+                        </p>
+                    </div>
+                    <div class="burger-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Entrantes -->
+    <section id="entrantes" class="entrantes-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Para Compartir</span>
+                <h2 class="section-title">
+                    Entrantes
+                    <span class="text-gradient">Premium</span>
+                </h2>
+            </div>
+
+            <div class="entrantes-grid">
+                <!-- Patatas Pulled -->
+                <div class="entrante-card">
+                    <div class="entrante-image">
+                        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&q=80" alt="Patatas Pulled">
+                    </div>
+                    <div class="entrante-content">
+                        <h3 class="entrante-name">Patatas Pulled</h3>
+                        <p class="entrante-description">
+                            Crujientes patatas con pulled pork ahumado, queso cheddar y salsa BBQ
+                        </p>
+                    </div>
+                    <div class="entrante-accent"></div>
+                </div>
+
+                <!-- Patatas Bacon -->
+                <div class="entrante-card">
+                    <div class="entrante-image">
+                        <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=800&q=80" alt="Patatas Bacon">
+                    </div>
+                    <div class="entrante-content">
+                        <h3 class="entrante-name">Patatas Bacon</h3>
+                        <p class="entrante-description">
+                            Patatas gajo con bacon crujiente, cheddar fundido y sour cream
+                        </p>
+                    </div>
+                    <div class="entrante-accent"></div>
+                </div>
+
+                <!-- Patatas Trufa -->
+                <div class="entrante-card">
+                    <div class="entrante-image">
+                        <img src="https://images.unsplash.com/photo-1630384060421-cb20aed55673?w=800&q=80" alt="Patatas Trufa">
+                    </div>
+                    <div class="entrante-content">
+                        <h3 class="entrante-name">Patatas Trufa</h3>
+                        <p class="entrante-description">
+                            Patatas fritas con aceite de trufa, parmesano rallado y perejil fresco
+                        </p>
+                    </div>
+                    <div class="entrante-accent"></div>
+                </div>
+
+                <!-- Nachos Pulled Pork -->
+                <div class="entrante-card">
+                    <div class="entrante-image">
+                        <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=800&q=80" alt="Nachos Pulled Pork">
+                    </div>
+                    <div class="entrante-content">
+                        <h3 class="entrante-name">Nachos Pulled Pork</h3>
+                        <p class="entrante-description">
+                            Nachos crujientes con pulled pork, jalapeños, guacamole y queso fundido
+                        </p>
+                    </div>
+                    <div class="entrante-accent"></div>
+                </div>
+
+                <!-- Alitas BBQ -->
+                <div class="entrante-card">
+                    <div class="entrante-image">
+                        <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?w=800&q=80" alt="Alitas BBQ">
+                    </div>
+                    <div class="entrante-content">
+                        <h3 class="entrante-name">Alitas BBQ</h3>
+                        <p class="entrante-description">
+                            Alitas de pollo glaseadas con nuestra salsa BBQ ahumada casera
+                        </p>
+                    </div>
+                    <div class="entrante-accent"></div>
+                </div>
+
+                <!-- Rollitos de Primavera -->
+                <div class="entrante-card">
+                    <div class="entrante-image">
+                        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&q=80" alt="Rollitos de Primavera">
+                    </div>
+                    <div class="entrante-content">
+                        <h3 class="entrante-name">Rollitos de Primavera</h3>
+                        <p class="entrante-description">
+                            Crujientes rollitos rellenos de verduras con salsa agridulce
+                        </p>
+                    </div>
+                    <div class="entrante-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú Especial Domingos -->
+    <section id="domingos" class="domingos-section">
+        <div class="domingos-decor decor-1"></div>
+        <div class="domingos-decor decor-2"></div>
+
+        <div class="container">
+            <div class="section-header">
+
+                <span class="section-tag">Amalur Taberna</span>
+                <h2 class="section-title">
+                    Domingos
+                    <span class="text-gradient">Especiales</span>
+                </h2>
+                <p class="section-subtitle">
+                    Platos tradicionales con el toque Amalur. Solo los domingos.
+                </p>
+            </div>
+
+            <div class="domingos-frame">
+                <div class="domingos-content">
+                    <div class="domingos-grid">
+                        <!-- Croquetas -->
+                        <div class="domingo-item">
+                            <div class="domingo-header">
+                                <h3 class="domingo-name">Croquetas</h3>
+                                <span class="domingo-price">7€</span>
+                            </div>
+                            <div class="domingo-line"></div>
+                        </div>
+
+                        <!-- Piparras en tempura -->
+                        <div class="domingo-item">
+                            <div class="domingo-header">
+                                <h3 class="domingo-name">Piparras en tempura</h3>
+                                <span class="domingo-price">8€</span>
+                            </div>
+                            <div class="domingo-line"></div>
+                        </div>
+
+                        <!-- Rabas -->
+                        <div class="domingo-item">
+                            <div class="domingo-header">
+                                <h3 class="domingo-name">Rabas</h3>
+                                <span class="domingo-price">8€</span>
+                            </div>
+                            <div class="domingo-line"></div>
+                        </div>
+
+                        <!-- Revuelto de hongos -->
+                        <div class="domingo-item">
+                            <div class="domingo-header">
+                                <h3 class="domingo-name">Revuelto de hongos</h3>
+                                <span class="domingo-price">7€</span>
+                            </div>
+                            <div class="domingo-line"></div>
+                        </div>
+
+                        <!-- Revuelto de morcilla -->
+                        <div class="domingo-item">
+                            <div class="domingo-header">
+                                <h3 class="domingo-name">Revuelto de morcilla</h3>
+                                <span class="domingo-price">7€</span>
+                            </div>
+                            <div class="domingo-line"></div>
+                        </div>
+
+                        <!-- Zamburiñas -->
+                        <div class="domingo-item">
+                            <div class="domingo-header">
+                                <h3 class="domingo-name">Zamburiñas</h3>
+                                <span class="domingo-price">8€</span>
+                            </div>
+                            <div class="domingo-line"></div>
+                        </div>
+
+                        <!-- Codillo con patatas -->
+                        <div class="domingo-item especial">
+                          
+                            <div class="domingo-header">
+                                <h3 class="domingo-name">Codillo con patatas</h3>
+                                <span class="domingo-price">11€</span>
+                            </div>
+                            <div class="domingo-line especial-line"></div>
+                        </div>
+
+                        <!-- Costillas de cerdo -->
+                        <div class="domingo-item especial">
+                           
+                            <div class="domingo-header">
+                                <h3 class="domingo-name">Costillas de cerdo al horno</h3>
+                                <span class="domingo-price">11€</span>
+                            </div>
+                            <div class="domingo-line especial-line"></div>
+                        </div>
+
+                        <!-- Ensalada mixta -->
+                        <div class="domingo-item">
+                            <div class="domingo-header">
+                                <h3 class="domingo-name">Ensalada mixta</h3>
+                                <span class="domingo-price">8€</span>
+                            </div>
+                            <div class="domingo-line"></div>
+                        </div>
+                    </div>
+
+                    <!-- Banner info -->
+                    <div class="domingos-banner">
+                        <p class="banner-text">
+                            ✨ Disponible exclusivamente los domingos ✨
+                        </p>
+                        <p class="banner-subtext">
+                            Tradición y sabor casero en cada plato
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección CTA / Reserva -->
+    <section id="reserva" class="cta-section">
+        <div class="cta-pattern"></div>
+
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-icon">🍔</div>
+                <h2 class="cta-title">
+                    Reserva tu mesa y vive
+                    <span class="text-gradient">la experiencia Amalur</span>
+                </h2>
+                <p class="cta-text">
+                    Smash burgers de lunes a domingo. Platos tradicionales los domingos.
+                </p>
+                
+                <a href="https://wa.me/34658489665?text=nos%20gustaría%20reservar" class="btn btn-cta" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                    Escribir en WhatsApp
+                </a>
+
+                <p class="cta-info">
+                    Atención telefónica de 12:00 a 23:00
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Ubicación -->
+    <section id="ubicacion" class="location-section">
+        <div class="container">
+            <div class="location-grid">
+                <!-- Información -->
+                <div class="location-info">
+                    <span class="section-tag">Encuéntranos</span>
+                    <h2 class="section-title">
+                        Nuestra
+                        <span class="text-gradient">Ubicación</span>
+                    </h2>
+
+                    <div class="location-details">
+                        <!-- Dirección -->
+                        <div class="detail-card">
+                            <div class="detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="detail-content">
+                                <p class="detail-title">Dirección</p>
+                                <p class="detail-text">Avd. Euskadi 83 – Barakaldo</p>
+                            </div>
+                        </div>
+
+                        <!-- Teléfono -->
+                        <div class="detail-card">
+                            <div class="detail-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="detail-content">
+                                <p class="detail-title">WhatsApp</p>
+                                <a href="https://wa.me/34944049866?text=nos%20gustaría%20reservar" class="detail-text link" target="_blank" rel="noopener noreferrer">Chatear ahora</a>
+                            </div>
+                        </div>
+
+                        <!-- Horario -->
+                        <div class="detail-card">
+                            <div class="detail-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="detail-content">
+                                <p class="detail-title">Horario</p>
+                                <p class="detail-text">Martes a Domingo: 12:00 - 23:00</p>
+                                <p class="detail-subtext">Lunes cerrado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa -->
+                <div class="location-map">
+                    <div class="map-wrapper">
+                    
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2904.45154444915!2d-2.9950159999999997!3d43.283864699999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2ses!4v1769465902717!5m2!1ses!2ses"
+                                width="100%" 
+                                height="400" 
+                                style="border:0; border-radius: 20px;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Ubicación Smash Burger Amalur">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-title">
+                    Smash Burger <span class="footer-highlight">Amalur</span>
+                </h3>
+                <p class="footer-subtitle">Amalur Taberna</p>
+                <p class="footer-quote">"El sabor que no se olvida"</p>
+
+                <div class="footer-social">
+                    <a href="https://wa.me/34944049866?text=nos%20gustaría%20reservar" class="social-icon" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#ubicacion" class="social-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </a>
+                </div>
+
+                <div class="footer-divider"></div>
+
+                <p class="footer-copyright">
+                    © 2024 Smash Burger Amalur. Todos los derechos reservados.
+                </p>
+                <p class="footer-address">
+                    Avd. Euskadi 83 – Barakaldo | 944 049 866
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Activar enlaces del navegador basado en la sección visible
+        document.addEventListener('DOMContentLoaded', function() {
+            // Comportamiento de scroll suave
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    const targetElement = document.querySelector(href);
+                    if (href !== '#' && targetElement) {
+                        e.preventDefault();
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                        
+                        // Cerrar menú móvil después de hacer click
+                        const menuToggle = document.getElementById('menu-toggle');
+                        if (menuToggle && menuToggle.checked) {
+                            menuToggle.checked = false;
+                        }
+                    }
+                });
+            });
+
+            // Detectar sección activa
+            const observerOptions = {
+                threshold: 0.3,
+                rootMargin: '-80px 0px -66% 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Remover clase activa de todos los enlaces
+                        document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(link => {
+                            link.classList.remove('active');
+                        });
+
+                        // Agregar clase activa al enlace correspondiente
+                        const id = entry.target.getAttribute('id');
+                        const activeLink = document.querySelector(`a[href="#${id}"]`);
+                        if (activeLink) {
+                            activeLink.classList.add('active');
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            // Observar todas las secciones principales
+            const sections = ['hero', 'menu', 'entrantes', 'domingos', 'ubicacion'];
+            sections.forEach(section => {
+                const element = document.getElementById(section);
+                if (element) {
+                    observer.observe(element);
+                }
+            });
+        });
+    </script>
+   </body>
 </html>
