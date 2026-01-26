@@ -87,8 +87,12 @@ Redes Sociales: Actualiza enlaces de WhatsApp e información de contacto
 
 ## Notes
 
-- This is a static website with no backend requirements
-- All functionality works without JavaScript (progressive enhancement)
-- The site is optimized for both desktop and mobile viewing
-- No build tools or package managers are required
-- Easy to maintain and update without technical expertise
+Este es un sitio web estático sin requisitos de backend
+
+Toda la funcionalidad funciona sin JavaScript (mejora progresiva)
+
+El sitio está optimizado para visualización tanto en escritorio como móvil
+
+No se requieren herramientas de build o gestores de paquetes
+
+Fácil de mantener y actualizar sin conocimientos técnicos
